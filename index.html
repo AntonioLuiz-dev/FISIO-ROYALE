@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fisio Royale — Saúde e Bem Estar</title>
+  <meta name="description"
+    content="Clínica multidisciplinar de fisioterapia, medicina estética, pilates e hidroginástica em Magé, RJ." />
+  <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="./assets/logo2.png" alt="Fisio Royale — Saúde e Bem Estar" class="nav-logo-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
+        <!-- Texto de fallback caso a imagem não carregue -->
+        <span class="logo-text logo-text-fallback">FISIO <span class="gold">ROYALE</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="https://wa.me/5521991340078" target="_blank" class="btn btn-nav">Agendar</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">Clínica Multidisciplinar</div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">FISIO</span>
+        <span class="title-line gold-text">ROYALE</span>
+      </h1>
+      <p class="hero-sub reveal">Saúde &amp; Bem Estar</p>
+      <p class="hero-desc reveal">Cuidado integrado e personalizado em um ambiente sofisticado, com protocolos de
+        excelência técnica em cada etapa do seu tratamento.</p>
+      <div class="hero-ctas reveal">
+        <a href="https://wa.me/5521991340078" target="_blank" class="btn btn-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Agendar Consulta
+        </a>
+        <a href="#servicos" class="btn btn-outline">Nossos Serviços</a>
+      </div>
+    </div>
+    <div class="hero-ornament hero-ornament-1"></div>
+    <div class="hero-ornament hero-ornament-2"></div>
+    <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- ═══════════ SOBRE ═══════════ -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="section-label reveal">Clínica Multidisciplinar</div>
+      <h2 class="section-title reveal">Quem <em>Somos</em></h2>
+      <div class="sobre-grid">
+        <div class="sobre-text reveal">
+          <p class="sobre-lead">A <strong>Fisio Royale</strong> é um centro de saúde e bem‑estar que oferece cuidado
+            integrado e personalizado em um ambiente sofisticado.</p>
+          <p>Destaca‑se pelo atendimento especializado com protocolos de excelência técnica em cada etapa do tratamento.
+            Nossa equipe multidisciplinar une fisioterapeutas, médicos e especialistas em um único espaço, garantindo
+            resultados superiores para cada paciente.</p>
+          <div class="pilares">
+            <div class="pilar reveal-stagger">
+              <div class="pilar-icon">✦</div>
+              <div>
+                <h4>Excelência</h4>
+                <p>Tecnologias de ponta e protocolos avançados</p>
+              </div>
+            </div>
+            <div class="pilar reveal-stagger">
+              <div class="pilar-icon">✦</div>
+              <div>
+                <h4>Personalização</h4>
+                <p>Tratamentos individualizados para cada paciente</p>
+              </div>
+            </div>
+            <div class="pilar reveal-stagger">
+              <div class="pilar-icon">✦</div>
+              <div>
+                <h4>Sofisticação</h4>
+                <p>Ambiente refinado e acolhedor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-visual reveal">
+          <div class="sobre-card">
+            <div class="sobre-card-inner">
+              <div class="sobre-logo-big">FISIO<br /><span>ROYALE</span></div>
+              <div class="sobre-divider"></div>
+              <p class="sobre-tagline">Saúde &amp; Bem Estar</p>
+              <div class="sobre-stats">
+                <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Dedicação</span></div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="stat-num">Multi</span><span class="stat-label">disciplinar</span></div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="stat-num">+10</span><span class="stat-label">Tratamentos</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVIÇOS ═══════════ -->
+  <section class="section servicos" id="servicos">
+    <div class="servicos-bg-pattern"></div>
+    <div class="container">
+      <div class="section-label reveal" style="color: var(--gold-light)">O Que Oferecemos</div>
+      <h2 class="section-title reveal" style="color: var(--cream)">Nossos <em>Serviços</em></h2>
+      <div class="servicos-grid">
+        <div class="servico-card reveal-stagger">
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <path d="M32 8C20 8 12 18 12 28c0 8 5 15 12 19v5h16v-5c7-4 12-11 12-19 0-10-8-20-20-20z"
+                stroke="currentColor" stroke-width="2" fill="none" />
+              <path d="M26 34l4 4 8-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg></div>
+          <h3>Fisioterapia</h3>
+          <p>Reabilitação ortopédica, esportiva e neurológica com equipamentos modernos e protocolos personalizados.</p>
+          <div class="servico-tags"><span>Traumato-ortopédica</span><span>Esportiva</span><span>Regenerativa</span>
+          </div>
+        </div>
+        <div class="servico-card reveal-stagger featured">
+          <div class="servico-badge">Destaque</div>
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="20" r="10" stroke="currentColor" stroke-width="2" />
+              <path d="M20 44c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="2" />
+              <path d="M44 28l4 4M48 28l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg></div>
+          <h3>Medicina Estética</h3>
+          <p>Botox, preenchimento labial, bioestimuladores, criolipólise, Ultraformer MPT, Lavieen e muito mais.</p>
+          <div class="servico-tags"><span>Facial</span><span>Corporal</span><span>Íntima</span></div>
+        </div>
+        <div class="servico-card reveal-stagger">
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <path d="M16 48V24M32 48V16M48 48V32" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <circle cx="16" cy="20" r="4" stroke="currentColor" stroke-width="2" />
+              <circle cx="32" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+              <circle cx="48" cy="28" r="4" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>Pilates</h3>
+          <p>Aparelhos mais modernos do mercado para fortalecimento, postura, flexibilidade e qualidade de vida.</p>
+          <div class="servico-tags"><span>Reformer</span><span>V12</span><span>Funcional</span></div>
+        </div>
+        <div class="servico-card reveal-stagger">
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <path d="M12 44c8-8 12-20 20-20s12 12 20 20" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" />
+              <path d="M8 36c5-10 12-18 24-18s19 8 24 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                opacity="0.5" />
+            </svg></div>
+          <h3>Hidroginástica</h3>
+          <p>Exercícios aquáticos de baixo impacto para todas as idades, especialmente indicados para reabilitação e
+            saúde do idoso.</p>
+          <div class="servico-tags"><span>Reabilitação</span><span>Saúde</span><span>Longevidade</span></div>
+        </div>
+        <div class="servico-card reveal-stagger">
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <path d="M32 16c-8 0-14 5-14 12 0 5 3 9 8 11v5h12v-5c5-2 8-6 8-11 0-7-6-12-14-12z" stroke="currentColor"
+                stroke-width="2" />
+              <path d="M24 52h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg></div>
+          <h3>Estética Facial</h3>
+          <p>Protocolos avançados de rejuvenescimento, harmonização e tratamentos para pele com tecnologias de última
+            geração.</p>
+          <div class="servico-tags"><span>Botox</span><span>Preenchimento</span><span>Bioestimulador</span></div>
+        </div>
+        <div class="servico-card reveal-stagger">
+          <div class="servico-icon"><svg viewBox="0 0 64 64" fill="none">
+              <path d="M20 20h24M20 28h24M20 36h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <rect x="12" y="12" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>Combos Especiais</h3>
+          <p>Protocolos combinados de emagrecimento, estética e reabilitação. Desconto especial na adesão conjunta de
+            pilates e hidroginástica.</p>
+          <div class="servico-tags"><span>Emagrecimento</span><span>Estética</span><span>Combo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EQUIPE ═══════════ -->
+  <section class="section equipe" id="equipe">
+    <div class="container">
+      <div class="section-label reveal">Nossos Especialistas</div>
+      <h2 class="section-title reveal">Nossa <em>Equipe</em></h2>
+      <div class="equipe-grid">
+
+        <!-- ──────── CARD: Nelson Beloni ──────── -->
+        <div class="equipe-card reveal">
+          <div class="equipe-photo-wrap">
+            <img src="./assets/fundador.jpeg" alt="Nelson Beloni — Fisioterapeuta Fundador" class="equipe-photo"
+              loading="lazy" onerror="this.parentElement.classList.add('photo-fallback');" />
+            <!-- Exibido automaticamente se a imagem não existir -->
+            <div class="equipe-photo-placeholder" aria-hidden="true">
+              <span>NB</span>
+            </div>
+            <div class="equipe-photo-overlay">
+              <span class="equipe-photo-name">Nelson Beloni</span>
+              <span class="equipe-photo-role">Fisioterapeuta Fundador</span>
+            </div>
+          </div>
+
+          <div class="equipe-body">
+            <div class="equipe-name-block">
+              <h3>Nelson Beloni</h3>
+              <span class="equipe-role">Fisioterapeuta Fundador</span>
+            </div>
+            <p>Fisioterapeuta pós-graduado em dermatofuncional e fisioterapia traumato-ortopédica esportiva. Atua com
+              procedimentos injetáveis avançados de estética — botox, preenchimento labial, bioestimuladores de
+              colágeno, enzimas para gordura localizada e tecnologias modernas como Ultraformer MPT, Lavieen e
+              Criolipólise.</p>
+            <div class="equipe-tags">
+              <span>Dermatofuncional</span>
+              <span>Injetáveis</span>
+              <span>Esportiva</span>
+              <span>Futebol</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ──────── CARD: Rafael Orige ──────── -->
+        <div class="equipe-card reveal">
+          <div class="equipe-photo-wrap">
+            <img src="./assets/medico.jpeg" alt="Rafael Orige — Médico" class="equipe-photo" loading="lazy"
+              onerror="this.parentElement.classList.add('photo-fallback');" />
+            <div class="equipe-photo-placeholder" aria-hidden="true">
+              <span>RO</span>
+            </div>
+            <div class="equipe-photo-overlay">
+              <span class="equipe-photo-name">Rafael Orige</span>
+              <span class="equipe-photo-role">Médico</span>
+            </div>
+          </div>
+
+          <div class="equipe-body">
+            <div class="equipe-name-block">
+              <h3>Rafael Orige</h3>
+              <span class="equipe-role">Médico</span>
+            </div>
+            <p>Diretor da Clínica Origens — Barra da Tijuca. Membro Adjunto do Colégio Brasileiro de Cirurgia Plástica
+              (CBCP). Atua em medicina estética, emagrecimento e cirurgias estéticas com foco em segurança, resultados
+              naturais e abordagem individualizada.</p>
+            <div class="equipe-tags">
+              <span>Medicina Estética</span>
+              <span>CBCP</span>
+              <span>Emagrecimento</span>
+              <span>Cirurgia</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROMOÇÕES ═══════════ -->
+  <section class="section promocoes" id="promocoes">
+    <div class="promo-bg-pattern"></div>
+    <div class="container">
+      <div class="section-label reveal" style="color: var(--gold-light)">Ofertas Exclusivas</div>
+      <h2 class="section-title reveal" style="color: var(--cream)">Promoções de <em>Inauguração</em></h2>
+      <div class="promo-grid">
+        <div class="promo-card promo-featured reveal">
+          <div class="promo-ribbon">🎁 Inauguração</div>
+          <div class="promo-icon">👕</div>
+          <h3>Kit Boas‑Vindas</h3>
+          <p>Os <strong>10 primeiros</strong> que fecharem matrícula ganham um kit exclusivo com camisa e garrafa Fisio
+            Royale.</p>
+          <div class="promo-cta"><a href="https://wa.me/5521991340078" target="_blank" class="btn btn-gold">Garantir
+              Vaga</a></div>
+        </div>
+        <div class="promo-card reveal">
+          <div class="promo-icon">💉</div>
+          <h3>Preenchimento Labial</h3>
+          <div class="promo-price">
+            <span class="price-main">R$ 599,90</span>
+            <span class="price-parcel">ou 4× de R$ 164,99</span>
+          </div>
+          <p>Preenchimento labial 1ml com resultado natural e duradouro.</p>
+          <div class="promo-cta"><a href="https://wa.me/5521991340078" target="_blank"
+              class="btn btn-outline-light">Agendar</a></div>
+        </div>
+        <div class="promo-card reveal">
+          <div class="promo-icon">✨</div>
+          <h3>Combo Premium</h3>
+          <div class="promo-price">
+            <span class="price-old">R$ 1.899,99</span>
+            <span class="price-main">R$ 999,99</span>
+            <span class="price-parcel">em até 10× de R$ 118,99</span>
+          </div>
+          <p>Preenchimento labial + Botox terço superior Dysport 50ui. Resultado completo e harmonioso.</p>
+          <div class="promo-cta"><a href="https://wa.me/5521991340078" target="_blank"
+              class="btn btn-outline-light">Agendar</a></div>
+        </div>
+        <div class="promo-card reveal">
+          <div class="promo-icon">🏊</div>
+          <h3>Pilates + Hidroginástica</h3>
+          <p>Desconto especial na adesão conjunta dos dois serviços. Combine o melhor do movimento aquático e dos
+            aparelhos modernos.</p>
+          <div class="promo-cta"><a href="https://wa.me/5521991340078" target="_blank"
+              class="btn btn-outline-light">Consultar</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTATO ═══════════ -->
+  <section class="section contato" id="contato">
+    <div class="container">
+      <div class="section-label reveal">Fale Conosco</div>
+      <h2 class="section-title reveal">Entre em <em>Contato</em></h2>
+      <div class="contato-grid">
+        <div class="contato-info reveal">
+          <div class="contato-item">
+            <div class="contato-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <strong>Endereço</strong>
+              <p>Avenida Roberto Silveira, 2255<br />Limeira — Piabeta, Magé/RJ<br /><small>Ao lado da Larissa Pinheiro
+                  Fotografia</small></p>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="contato-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/5521991340078" target="_blank">(21) 99134-0078</a></p>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="contato-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+              </svg>
+            </div>
+            <div>
+              <strong>Instagram</strong>
+              <p><a href="https://www.instagram.com/fisioroyale" target="_blank">@fisioroyale</a></p>
+            </div>
+          </div>
+          <a href="https://wa.me/5521991340078" target="_blank" class="btn btn-gold btn-large">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Agendar via WhatsApp
+          </a>
+        </div>
+        <div class="contato-map reveal">
+          <iframe title="Localização Fisio Royale"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.0!2d-43.05!3d-22.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDM5JzAwLjAiUyA0M8KwMDMnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1680000000000!5m2!1spt-BR!2sbr"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-overlay">
+            <span>Av. Roberto Silveira, 2255 — Piabeta, Magé/RJ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="./assets/logo.jpeg" alt="Fisio Royale" class="footer-logo-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
+        <!-- Texto de fallback caso a imagem não carregue -->
+        <span class="logo-text logo-text-fallback">FISIO <span class="gold">ROYALE</span></span>
+        <p>Saúde &amp; Bem Estar</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Fisio Royale — Saúde e Bem Estar. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <strong>AL Desenvolvimento Web</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5521991340078" target="_blank" class="fab-whatsapp" aria-label="Fale conosco pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
